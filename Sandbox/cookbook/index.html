@@ -9,26 +9,19 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&display=swap" rel="stylesheet"/>
     <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
         <meta property="og:type" content="website" />
         <meta property="og:title" content="Recipe Book | Apple Crisp" />
-        <meta
-        property="og:description"
-        content="A delicious and easy apple crisp recipe."
-    />
-    <meta property="og:url" content="https://yourwebsite.com/recipes/" />
+        <meta property="og:description" content="A delicious and easy apple crisp recipe."/>
+        <meta property="og:url" content="https://yourwebsite.com/recipes/" />
     
-
     <!-- X/Twitter Card metadata -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Recipe Book | Apple Crisp" />
-    <meta
-      name="twitter:description"
-      content="A delicious and easy apple crisp recipe."
-    />
-    
+    <meta name="twitter:description" content="A delicious and easy apple crisp recipe." />
     <link rel="icon" href="https://www.flaticon.com/free-icons/recipe" />
-  </head>
 
+  </head>
   <body>
     <header class="site-header">
       <div class="logo-area">
@@ -58,46 +51,9 @@
     </header>
 
     <main>
-      <article class="recipe-card">
-        <div class="recipe-image">
-          <img
-            src="images/apple-crisp.jpg"
-            alt="Fresh apple crisp with a golden brown topping"
-          />
-        </div>
-
-        <div class="recipe-content">
-          <button class="recipe-category">Dessert</button>
-
-          <h2>Apple Crisp</h2>
-
-          <span
-            class="rating"
-            role="img"
-            aria-label="Rating: 4 out of 5 stars"
-          >
-            <span aria-hidden="true" class="icon-star">⭐</span>
-            <span aria-hidden="true" class="icon-star">⭐</span>
-            <span aria-hidden="true" class="icon-star">⭐</span>
-            <span aria-hidden="true" class="icon-star">⭐</span>
-            <span aria-hidden="true" class="icon-star-empty">☆</span>
-          </span>
-
-          <p class="recipe-description">
-            This warm and delicious apple crisp is made with fresh apples,
-            cinnamon, and a buttery oat topping. It is an easy dessert that is
-            perfect for sharing with family and friends.
-          </p>
-
-          <div class="recipe-info">
-            <p><strong>Prep Time:</strong> 15 minutes</p>
-            <p><strong>Cook Time:</strong> 40 minutes</p>
-            <p><strong>Servings:</strong> 6</p>
-          </div>
-        </div>
-      </article>
+      <section id="recipe-container"></section>
     </main>
-
+    
     <footer class="site-footer">
       <div class="footer-content">
         <p>

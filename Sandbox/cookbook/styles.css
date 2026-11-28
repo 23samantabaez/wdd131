@@ -115,6 +115,7 @@ a {
   object-fit: cover;
 }
 
+
 .recipe-content {
   display: flex;
   flex-direction: column;
@@ -152,8 +153,6 @@ a {
 .recipe-info p {
   margin: 0;
 }
-
-
 
 .site-footer {
   padding: 2rem 1.5rem;
