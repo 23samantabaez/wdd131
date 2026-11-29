@@ -1,0 +1,168 @@
+
+<!DOCTYPE html>
+<html lang="en-us">
+	<head>
+		<meta charset="utf-8" />
+		<title>Site Plan</title>
+		<link type="text/css" rel="stylesheet" href="site-plan.css" />
+	</head>
+
+	<body>
+		<header>
+			<h1>My Christmas List Project Plan</h1>
+			<h2>Samanta Baez</h2>
+			<h2>WDD 131</h2>
+			<!-- In the header above, add the name or your site, your name and class number. For example if you are in section 3 you would put WDD 131.03 -->
+		</header>
+		<main>
+			
+			<hr />
+			<h2>Overview</h2>
+			<h3>Purpose</h3>
+			<p>For users to have a place to organize and share their Christmas wishlist with friends and family.</p>
+			<!-- change this -->
+
+			<h3>Audience</h3>
+			<p>Christmas shoppers and gift-givers who want to share their wishlists with friends and family.</p>
+			<!-- change this -->
+
+			<h3>Dynamic elements</h3>
+			<p>User inputs, database integration, ability to create and manage wishlists by adding, deleting and editing items.</p>
+			<!-- change this -->
+
+			<hr />
+			<h2>Branding</h2>
+			<h3>Website Logo</h3>
+			<!-- Replace this with some sort of logo for your site.  A logo can be as simple as the name of your site in a nice font :) -->
+			<img src="images/logo.png" alt="Logo image" />
+			<hr />
+			<h2>Style Guide</h2>
+
+			<h3>Color Palette</h3>
+			<!--  The colors you choose for a website are one of the most important decisions you will make. Follow the instructions on the activity in iLearn then return and replace the color codes below with the hex color codes (the 6 digit numbers that show at the bottom of each color) for the colors you have chosen below.  You should have at least 2 colors but do not have to fill in all 4 if you do not need them.  -->
+
+			<!-- Copy and paste the URL to your finished palette below Make sure to paste it into both spots -->
+			Palette URL:
+			<a
+				href="https://coolors.co/864521-882024-e7d0ae-51250f-213726"
+				target="_blank"
+				>https://coolors.co/864521-882024-e7d0ae-51250f-213726</a
+			>
+
+			<table class="colors">
+				<tbody>
+					<tr>
+						<th>Primary</th>
+						<th>Secondary</th>
+						<th>Accent 1</th>
+						<th>Accent 2</th>
+					</tr>
+					<!-- Replace the numbers in the boxes below with your hex color codes. Then switch to the site-plan.css file and change your colors there as well. -->
+					<tr>
+						<td class="primary">[#213726]</td>
+						<td class="secondary">[#882024]</td>
+						<td class="accent1">[#E7D0AE]</td>
+						<td class="accent2">[#864521]</td>
+					</tr>
+				</tbody>
+			</table>
+
+			
+
+			<h3>Pseudocode for your project</h3>
+
+			<p>
+
+            Load the Christmas wish-list website.
+
+            Display the title and countdown to Christmas.
+
+            Load all saved names and their wish lists.
+
+            Display a button for each person.
+
+            When the user selects a name:
+                Display that person's wish list.
+                Display each item in its current order.
+                Show the item name, link, photo, and purchased status.
+
+            If the user clicks "Add a name":
+                Ask the user to enter a name.
+                If the name is not empty:
+                    Add the name to the list.
+                    Save the updated names.
+                    Display a new button for the name.
+
+            If the user enters a new wish-list item:
+                Get the item name.
+                Get the optional link.
+                Get the optional photo.
+                
+                If the item name is empty:
+                    Display an error message.
+                Otherwise:
+                    Add the item to the selected person's list.
+                    Save the updated list.
+                    Display the new item.
+
+            When the user marks an item as purchased:
+                Change the item's status to purchased.
+                Save the updated status.
+                Display "Purchased."
+
+            When the user clicks the purchased button again:
+                Change the item's status back to not purchased.
+                Save the updated status.
+
+            When the user moves an item up:
+                Switch its position with the item above it.
+                Save the new order.
+                Refresh the wish list.
+
+            When the user moves an item down:
+                Switch its position with the item below it.
+                Save the new order.
+                Refresh the wish list.
+
+            When the user drags an item:
+                Detect its new position.
+                Update the order of the wish list.
+                Save the new order.
+
+            When the user removes an item:
+                Delete the item from the selected person's list.
+                Save the updated list.
+                Refresh the wish list.
+
+            Store all names, wish-list items, links, photos, purchased statuses, and item orders
+            in the connected database.
+
+			</p>
+
+			<h3>Wireframes</h3>
+			<p>
+				Create wireframes for your project page(s). One for each page and list them
+				here. 
+			</p>
+
+			<h3>Landing page</h3>
+			<p>
+				A countdown to Christmas will be displayed.
+			</p>
+			<img src="images/Screenshot 2026-11-28 at 8.02.09 PM.png" alt="home page wireframe" />
+
+			<h3>User lists display</h3>
+			<p>
+				User can click on any of the uploaded lists to view the items in that list. They can also add a new list by clicking the "Add a name" button. Users can mark items as purchased for others.
+			</p>
+            <img src="images/Screenshot 2026-11-28 at 8.02.35 PM.png" alt="User lists display wireframe" />
+
+            <h3>My list</h3>
+			<p>
+				User inserts their name and can add items to their list. They can also mark items as purchased, move items up or down, and remove items from the list.
+			</p>
+            <img src="images/Screenshot 2026-11-28 at 8.02.47 PM.png" alt="My list wireframe" />
+
+		</main>
+	</body>
+</html>
